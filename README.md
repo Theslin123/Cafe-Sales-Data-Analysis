@@ -40,11 +40,87 @@ I created Pivot Charts to visualize the summarized data:
 Tools Used
 
 * Microsoft Excel
-    * Data Cleaning
-    * Pivot Tables
-    * Pivot Charts
-    * Data Visualization
+* Data Cleaning
+* Pivot Tables
+* Pivot Charts
+* Data Visualization
 
-Project Outcome
+      # Power BI Analysis
 
-This project helped me practice data cleaning, data summarization, and data visualization using Excel. It also helped me understand how to turn raw transaction data into meaningful insights.
+      Imported the cleaned dataset into Power BI for further analysis.
+
+      Data Preparation
+ * Imported the cleaned Excel dataset.
+ * Checked data types and columns.
+ * Prepared data for visualization.
+
+        Calculated Columns using DAX
+
+        Created calculated columns for:
+* Month Name
+* Year
+* Spending Category ( Low, Medium and High)
+* Day Name
+* Sales Status ( Above Average and Below Average)
+
+          DAX Measures
+
+          Created measures for calculating business metrics, including:
+* Total sales
+* Total Quantity Sold
+* Average Spending
+* Total Items Sold
+
+            # Power BI Dashboard Development
+
+            Developed interactive report pages to analyze different aspects of cafe sales.
+            The dashboard includes:
+   * Sales Overview
+   * Product Analysis
+   * Payment and Location Analysis
+   * Insights and Recommendations
+              
+            # Dashboard Features
+
+     * KPI Cards
+     * Bar Charts
+     * Line Charts
+     * Donut Charts
+     * Interactive Visualization
+     * Navigation Buttons
+     * Insights and Recommendations
+     * Drill-through
+
+              # Key Insights
+
+     * Coffee is the strong performing product.
+     * Digital Wallet is a commonly used payment method.
+     * In-store purchases contribute to cafe transactions.
+     * Customer spending varies across transactions.
+             
+              # Business Recommendationss
+
+     * Maintain sufficient stock of popular products.
+     * Improve data collection to reduce missing values.
+     * Encourage digital payment methods.
+     * Improve the in-store customer experience.
+     * Monitor product performance regularly.
+
+           # Skilled Gained
+
+      * Data cleaning and Transformation     
+      * Missing Value Handling
+      * Excel Pivot Tables and Pivot Charts
+      * Power BI Data Preparation
+      * DAX Calculated Columns and Measures
+      * Data Visualization
+      * KPI Analysis
+      * Dashboard Development
+      * Business Insights and Recommendations
+
+# Conclusion
+
+This project helped me gain practical experience in the complete data analysis process, from cleaning raw data in Excel to developing interactive dashboards in Power BI.
+
+It also improved my analytical thinking, problem-solving skills and understanding of how data can support business decision-making.
+      
